@@ -1,0 +1,25 @@
+name: Task
+description: This template provides a basic structure for task issues.
+body:
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      description: This is a list of tasks that need to be completed.
+      placeholder: |
+        - [ ] Task A.
+        - [ ] Task B.
+        - [ ] Task C.
+    validations:
+      required: false
+  - type: textarea
+    id: related_mods
+    attributes:
+      label: Related mods
+      description: List any related mods that are relevant to this task.
+      placeholder: |
+        - https://example.com/mod-a
+        - https://example.com/mod-b
+        - https://example.com/mod-c
+    validations:
+      required: false
